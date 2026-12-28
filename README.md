@@ -1,6 +1,6 @@
 # Doctor
 
-<p align="center">
+<p align="left">
   <img src="1.png">
 </p>
 
