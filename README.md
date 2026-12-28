@@ -15,7 +15,7 @@ A program for managing a clinic
   <img src="6.png">
 </p>
 
-1 - Create a administrator user with setup key admin
+1 - Create a administrator user with setup key: **admin**
 
 <p align="left">
   <img src="1.png">
